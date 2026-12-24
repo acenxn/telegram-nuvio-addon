@@ -1,0 +1,17 @@
+{
+  "name": "telegram-nuvio-addon",
+  "version": "1.0.0",
+  "description": "Private Telegram channel Stremio / Nuvio addon with GramJS MTProto indexing and HTTP 206 streaming",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "big-integer": "^1.6.52",
+    "telegram": "^2.26.22"
+  },
+  "license": "GPL-3.0"
+}

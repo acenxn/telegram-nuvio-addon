@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: telegram-nuvio-addon
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: TG_API_ID
+        sync: false
+      - key: TG_API_HASH
+        sync: false
+      - key: TG_BOT_TOKEN
+        sync: false
+      - key: TG_CHANNEL_ID
+        sync: false
+      - key: TG_SECRET
+        sync: false
+      - key: TG_SCAN_LIMIT
+        value: "5000"
